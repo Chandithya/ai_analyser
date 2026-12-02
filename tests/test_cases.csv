@@ -1,0 +1,4 @@
+test_resume,expected_top_role
+sample_resumes/resume_A_data_analyst.docx,Data Analyst
+sample_resumes/resume_B_ml_engineer.docx,Machine Learning Engineer
+sample_resumes/resume_C_nlp_engineer.docx,NLP Engineer

@@ -1,0 +1,9 @@
+role,required_skills,description
+Data Analyst,Python;SQL;Excel;Pandas;Power BI;Statistics;Data Cleaning,Analyse business data using SQL Excel and Python. Build dashboards with Power BI or Tableau. Clean data and apply statistics to report insights.
+Machine Learning Engineer,Python;Machine Learning;scikit-learn;FastAPI;Docker;MLflow;Model Deployment;Git,Build train and deploy machine learning models. Use scikit-learn pipelines expose models via FastAPI package with Docker and track experiments with MLflow.
+AI Engineer,Python;Deep Learning;LLM;RAG;REST APIs;Prompt Engineering;LangChain;Vector Database,Build AI applications using large language models and retrieval augmented generation. Design prompts integrate APIs and vector databases.
+NLP Engineer,Python;NLP;Transformers;Hugging Face;spaCy;Text Classification;PyTorch,Develop natural language processing systems using transformers and Hugging Face. Perform text classification named entity recognition and sentiment analysis.
+Computer Vision Engineer,Python;OpenCV;CNN;YOLO;Computer Vision;PyTorch;Deep Learning,Build image and video understanding systems. Work with OpenCV convolutional neural networks and YOLO object detection.
+Data Scientist,Python;Statistics;Machine Learning;Pandas;scikit-learn;SQL;Data Cleaning;Matplotlib,Explore data build predictive models and communicate findings with statistics visualisation and machine learning.
+Python Developer,Python;Flask;Django;REST APIs;SQL;Git;Data Structures,Develop backend services in Python using Flask or Django. Build REST APIs and work with SQL databases and Git.
+Data Engineer,Python;SQL;ETL;Apache Spark;Airflow;AWS;Docker,Build data pipelines and warehouses. Use Spark Airflow and cloud services to move and transform large datasets.

@@ -1,0 +1,67 @@
+skill,category,aliases
+Python,Programming,python|python3
+Java,Programming,java
+C++,Programming,c++|cpp
+C#,Programming,c#|csharp
+JavaScript,Programming,javascript|js|node.js|nodejs
+R,Programming,r programming|rstudio
+SQL,Databases,sql|mysql|postgresql|postgres|sqlite|sql server
+MongoDB,Databases,mongodb|mongo
+NoSQL,Databases,nosql
+Excel,Data Analysis,excel|ms excel|microsoft excel|advanced excel
+Pandas,Data Analysis,pandas
+NumPy,Data Analysis,numpy
+Power BI,Data Visualization,power bi|powerbi
+Tableau,Data Visualization,tableau
+Matplotlib,Data Visualization,matplotlib|seaborn
+Plotly,Data Visualization,plotly
+Statistics,Data Analysis,statistics|statistical analysis|hypothesis testing
+Data Cleaning,Data Analysis,data cleaning|data preprocessing|data wrangling|eda|exploratory data analysis
+Machine Learning,Machine Learning,machine learning|ml
+scikit-learn,Machine Learning,scikit-learn|sklearn|scikit learn
+XGBoost,Machine Learning,xgboost|lightgbm
+Feature Engineering,Machine Learning,feature engineering
+Model Deployment,Machine Learning,model deployment|deploy model|deployed model|model serving
+MLflow,MLOps,mlflow
+Deep Learning,Deep Learning,deep learning
+TensorFlow,Deep Learning,tensorflow|keras
+PyTorch,Deep Learning,pytorch
+CNN,Deep Learning,cnn|convolutional neural network|convolutional neural networks
+RNN/LSTM,Deep Learning,rnn|lstm|recurrent neural network
+NLP,NLP,nlp|natural language processing
+spaCy,NLP,spacy
+NLTK,NLP,nltk
+Transformers,NLP,transformers|bert|gpt
+Hugging Face,NLP,hugging face|huggingface
+Text Classification,NLP,text classification|sentiment analysis|named entity recognition|ner
+LLM,Generative AI,llm|llms|large language model|large language models
+RAG,Generative AI,rag|retrieval augmented generation|retrieval-augmented generation
+Prompt Engineering,Generative AI,prompt engineering
+LangChain,Generative AI,langchain
+Vector Database,Generative AI,vector database|faiss|pinecone|chromadb
+OpenCV,Computer Vision,opencv|cv2
+YOLO,Computer Vision,yolo|yolov5|yolov8
+Computer Vision,Computer Vision,computer vision|image processing|object detection|image classification
+FastAPI,Backend,fastapi
+Flask,Backend,flask
+Django,Backend,django
+REST APIs,Backend,rest api|rest apis|restful|apis|api development
+Streamlit,Tools,streamlit
+Docker,DevOps,docker|containerization
+Kubernetes,DevOps,kubernetes|k8s
+CI/CD,DevOps,ci/cd|github actions|jenkins
+Git,Tools,git|github|gitlab|version control
+Linux,Tools,linux|bash|shell scripting
+AWS,Cloud,aws|amazon web services|ec2|sagemaker
+Azure,Cloud,azure
+GCP,Cloud,gcp|google cloud|vertex ai
+Cloud Deployment,Cloud,cloud deployment|cloud computing|heroku|streamlit cloud
+Apache Spark,Big Data,spark|pyspark|apache spark
+Hadoop,Big Data,hadoop|hive
+Airflow,Big Data,airflow|apache airflow
+ETL,Data Engineering,etl|data pipeline|data pipelines
+Data Structures,Fundamentals,data structures|algorithms|dsa
+Web Scraping,Tools,web scraping|beautifulsoup|selenium|scrapy
+Jupyter,Tools,jupyter|colab|google colab
+Agile,Soft Skills,agile|scrum
+Communication,Soft Skills,communication|teamwork|presentation

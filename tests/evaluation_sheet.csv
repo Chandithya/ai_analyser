@@ -1,0 +1,4 @@
+test_resume,expected_top_role,actual_top_role,top_score,skills_found,result
+resume_A_data_analyst.docx,Data Analyst,Data Analyst,95.0,9,PASS
+resume_B_ml_engineer.docx,Machine Learning Engineer,Machine Learning Engineer,94.8,13,PASS
+resume_C_nlp_engineer.docx,NLP Engineer,NLP Engineer,100.0,9,PASS

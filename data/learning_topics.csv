@@ -1,0 +1,40 @@
+skill,topic,project_idea
+FastAPI,FastAPI basics: routes and request validation,Wrap a trained model in a /predict endpoint
+Docker,Docker fundamentals: images containers Dockerfile,Containerize your FastAPI or Streamlit app
+MLflow,Experiment tracking and model registry with MLflow,Track 3 model runs and compare metrics
+Model Deployment,Deploying an ML model as a service,Deploy a model API on Render
+Cloud Deployment,Cloud basics and deploying an app,Deploy your project on Streamlit Cloud or Render
+SQL,SQL joins aggregations and window functions,Analyse a sample database with 10 queries
+Excel,Excel formulas pivot tables and charts,Build a sales summary workbook with pivots
+Power BI,Power BI dashboards and DAX basics,Build a one-page sales dashboard
+Pandas,Data manipulation with Pandas,Clean a messy CSV dataset
+Statistics,Descriptive statistics and hypothesis testing,A/B test analysis on a sample dataset
+Machine Learning,Supervised learning basics and model evaluation,Train a classifier and report precision and recall
+scikit-learn,scikit-learn pipelines and cross-validation,Build an end-to-end sklearn pipeline
+Deep Learning,Neural networks with PyTorch or TensorFlow,Train an MNIST classifier
+LLM,Working with LLM APIs and prompting,Build a small chatbot
+RAG,Retrieval augmented generation with a vector store,Build a PDF question-answering app
+LangChain,LangChain basics: chains and agents,Build a document Q&A chain
+Vector Database,Embeddings and vector search with FAISS,Semantic search over your notes
+NLP,NLP basics: tokenization TF-IDF embeddings,Build a sentiment classifier
+Transformers,Transformer architecture and fine-tuning BERT,Fine-tune BERT on a text dataset
+Hugging Face,Hugging Face transformers and datasets,Run a pretrained NER pipeline
+spaCy,spaCy pipelines and entity extraction,Extract entities from text
+OpenCV,OpenCV image processing basics,Build a face detector
+CNN,Convolutional neural networks,Classify images with a CNN
+YOLO,Object detection with YOLO,Detect objects in a video
+Computer Vision,Computer vision fundamentals,Build an image classification app
+Flask,Flask web apps and APIs,Build a to-do REST API
+Django,Django models views and ORM,Build a blog app
+REST APIs,REST API design and testing,Build and document an API
+Git,Git and GitHub workflow,Publish a project with a good README
+Apache Spark,PySpark DataFrames,Process a large CSV with PySpark
+Airflow,Orchestrating pipelines with Airflow,Schedule a daily ETL DAG
+ETL,ETL pipeline design,Build an extract-transform-load script
+AWS,AWS core services (S3 EC2),Host a model API on AWS
+Data Cleaning,Data cleaning and EDA,EDA report on a public dataset
+Data Structures,Data structures and algorithms practice,Solve 30 practice problems
+Prompt Engineering,Prompt design patterns,Create a prompt library with tests
+PyTorch,PyTorch tensors and training loops,Train a small model from scratch
+Text Classification,Text classification techniques,Build a spam classifier
+Matplotlib,Plotting with Matplotlib,Visualise a dataset with 5 charts
